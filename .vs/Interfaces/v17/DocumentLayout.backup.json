@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\MINEDUCYT\\source\\repos\\Interfaces\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CEDE0D28-899A-4040-A78D-A63697309CD4}|Interfaces\\Interfaces.csproj|c:\\users\\mineducyt\\source\\repos\\interfaces\\interfaces\\repositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEDE0D28-899A-4040-A78D-A63697309CD4}|Interfaces\\Interfaces.csproj|solutionrelative:interfaces\\repositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEDE0D28-899A-4040-A78D-A63697309CD4}|Interfaces\\Interfaces.csproj|c:\\users\\mineducyt\\source\\repos\\interfaces\\interfaces\\irepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEDE0D28-899A-4040-A78D-A63697309CD4}|Interfaces\\Interfaces.csproj|solutionrelative:interfaces\\irepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEDE0D28-899A-4040-A78D-A63697309CD4}|Interfaces\\Interfaces.csproj|c:\\users\\mineducyt\\source\\repos\\interfaces\\interfaces\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEDE0D28-899A-4040-A78D-A63697309CD4}|Interfaces\\Interfaces.csproj|solutionrelative:interfaces\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEDE0D28-899A-4040-A78D-A63697309CD4}|Interfaces\\Interfaces.csproj|c:\\users\\mineducyt\\source\\repos\\interfaces\\interfaces\\clienterepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEDE0D28-899A-4040-A78D-A63697309CD4}|Interfaces\\Interfaces.csproj|solutionrelative:interfaces\\clienterepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEDE0D28-899A-4040-A78D-A63697309CD4}|Interfaces\\Interfaces.csproj|c:\\users\\mineducyt\\source\\repos\\interfaces\\interfaces\\iclienterepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEDE0D28-899A-4040-A78D-A63697309CD4}|Interfaces\\Interfaces.csproj|solutionrelative:interfaces\\iclienterepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Repositorio.cs",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\source\\repos\\Interfaces\\Interfaces\\Repositorio.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Repositorio.cs",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\source\\repos\\Interfaces\\Interfaces\\Repositorio.cs",
+              "RelativeToolTip": "Interfaces\\Repositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T02:39:58.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\source\\repos\\Interfaces\\Interfaces\\IRepositorio.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IRepositorio.cs",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\source\\repos\\Interfaces\\Interfaces\\IRepositorio.cs",
+              "RelativeToolTip": "Interfaces\\IRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T02:22:33.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClienteRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\source\\repos\\Interfaces\\Interfaces\\ClienteRepositorio.cs",
+              "RelativeDocumentMoniker": "Interfaces\\ClienteRepositorio.cs",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\source\\repos\\Interfaces\\Interfaces\\ClienteRepositorio.cs",
+              "RelativeToolTip": "Interfaces\\ClienteRepositorio.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T23:15:47.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IClienteRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\source\\repos\\Interfaces\\Interfaces\\IClienteRepositorio.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IClienteRepositorio.cs",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\source\\repos\\Interfaces\\Interfaces\\IClienteRepositorio.cs",
+              "RelativeToolTip": "Interfaces\\IClienteRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T23:09:51.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\source\\repos\\Interfaces\\Interfaces\\Program.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Program.cs",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\source\\repos\\Interfaces\\Interfaces\\Program.cs",
+              "RelativeToolTip": "Interfaces\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T23:03:48.25Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
